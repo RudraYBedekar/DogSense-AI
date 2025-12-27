@@ -1,0 +1,11 @@
+# Ignore datasets
+*.csv
+*.mat
+
+# Optional: ignore data folder if you use one
+data/
+datasets/
+
+# Ignore cache
+__pycache__/
+.cache/
